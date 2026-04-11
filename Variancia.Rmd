@@ -1,0 +1,28 @@
+---
+title: "Cálculo da Variância"
+output: html_document
+
+---
+
+## Variância Amostral e Soma de Quadrados
+
+A variância amostral ($s^2$) pode ser expressa em sua forma computacional, útil para o cálculo da Soma de Quadrados em ANOVA:
+
+$$s^2 = \frac{\sum_{i=1}^{n} (y_i - \bar{y})^2}{n - 1} = \frac{\sum_{i=1}^{n} y_i^2 - \frac{\left(\sum_{i=1}^{n} y_i \right)^2}{n}}{n - 1}$$
+
+### Expansão Algébrica
+
+O numerador dessa fração, que representa a Soma de Quadrados total, pode ser expandido algebricamente da seguinte forma:
+
+$$\sum_{i=1}^{n} (y_i - \bar{y})^2 = \sum_{i=1}^{n} y_i^2 - 2\bar{y}\sum_{i=1}^{n} y_i + n\bar{y}^2$$
+
+Substituindo a média amostral $\bar{y}$ por $\frac{\sum y_i}{n}$, obtemos:
+
+$$= \sum_{i=1}^{n} y_i^2 - \frac{2\left(\sum y_i\right)^2}{n} + \frac{\left(\sum y_i\right)^2}{n}$$
+
+### Simplificação Final
+
+Após a simplificação dos termos, chegamos à fórmula operacional para a Soma de Quadrados (numerador de $s^2$):
+
+$$SQ_{total} = \sum_{i=1}^{n} y_i^2 - \frac{\left(\sum_{i=1}^{n} y_i\right)^2}{n}$$
+
