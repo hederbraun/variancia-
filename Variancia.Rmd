@@ -1,8 +1,4 @@
----
-title: "Cálculo da Variância"
-output: html_document
 
----
 
 ## Variância Amostral e Soma de Quadrados
 
